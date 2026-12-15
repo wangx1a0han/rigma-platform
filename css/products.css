@@ -279,3 +279,46 @@
 @media (prefers-reduced-motion:no-preference) {
     html { scroll-behavior: smooth; }
 }
+
+.related-guide {margin-top:22px;line-height:1.6}
+.related-guide .guide-languages, .contact-panel .guide-languages {margin-top:12px}
+.catalog-main .inline-link {text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.contact-panel > div, .contact-panel > a {min-width:0;overflow-wrap:anywhere}
+.guide article {max-width:1160px;padding-bottom:clamp(56px,8vw,112px)}
+.guide article > .guide-languages {margin-top:24px}
+.guide .catalog-title {font-size:clamp(44px,5.3vw,84px);line-height:1.02;text-wrap:balance}
+.guide .catalog-hero {padding-block:clamp(32px,4vw,76px)}
+.guide .catalog-hero-visual img {height:clamp(300px,30vw,450px)}
+.guide :is(.guide-row,.guide-table){padding:clamp(32px,4vw,64px) 0;border-top:1px solid var(--rigma-line)}
+.guide h2 {font-size:clamp(25px,2.55vw,38px);line-height:1.16;letter-spacing:-.034em;text-wrap:balance}
+.guide-row {display:grid;grid-template-columns: minmax(0,1fr) minmax(0,1.7fr);gap:6%}
+.guide-row p, .guide-table p {font-size:clamp(16px,1.25vw,19px);line-height:1.7;color:#c6caca;max-width:68ch}
+.guide-row p+p, .guide-table p {margin-top:18px}
+.guide-table table {width:100%;border-collapse:collapse;table-layout:fixed;margin-top:32px;text-align:left}
+.guide-table :is(th,td) {padding:16px;line-height:1.5;border-bottom:1px solid var(--rigma-line);overflow-wrap:anywhere;hyphens:auto}
+.guide-table thead {background:var(--rigma-panel);color:var(--accent)}
+.guide-table tbody th {color:var(--rigma-muted);font-weight:400}
+.guide-table td a {color:var(--accent);display:inline-block;padding-block:6px;text-decoration:underline;text-underline-offset:5px}
+.guide .contact-panel {margin-top:20px}
+@media(max-width:800px){
+    .guide .catalog-title {font-size:clamp(34px,9.4vw,58px)}
+    .guide .catalog-hero-visual img {height:min(66vw,330px)}
+    .guide-row {grid-template-columns:1fr;gap:18px}
+    .guide-table :is(th,td) {font-size:14px;padding:14px 5px}
+    .guide-table table {margin-top:20px}
+    .guide-table p a {white-space:nowrap}
+    .guide-languages {column-gap:18px}
+}
+@media(max-width:460px){
+    .guide-languages {display:grid;grid-template-columns:1fr 1.35fr;gap:0 12px}
+    .guide .catalog-eyebrow {text-wrap:balance;overflow-wrap:anywhere}
+}
+@media(max-width:800px){
+    .contact-panel {padding:24px 20px}
+    .contact-panel .catalog-eyebrow {letter-spacing:.12em}
+    .contact-panel .catalog-button {max-width:100%}
+}
+@media(max-width:380px){
+    .guide-table :is(td,th) {padding-inline:3px;font-size:13px}
+    .guide .contact-panel h2 {font-size:24px}
+}
