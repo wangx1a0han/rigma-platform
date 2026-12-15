@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Stage Hoist Flight Cases | RIGMA</title>
     <meta name="description" content="Purpose-built RIGMA flight cases for 250 kg, 500 kg, 1000 kg and 2000 kg stage hoists.">
-    <link rel="stylesheet" href="/css/style.css?v=3">
-    <link rel="stylesheet" href="/css/products.css?v=3">
+    <link rel="stylesheet" href="/css/style.css?v=4">
+    <link rel="stylesheet" href="/css/products.css?v=4">
     <style>
         .flight-case-page{
-            --case-green:#8cff00;
+            --case-green:var(--rigma-green);
         }
 
         .flight-case-page .case-hero{
@@ -27,8 +27,8 @@
         .flight-case-page .case-hero-note{
             padding:34px;
             border-left:3px solid var(--case-green);
-            background:#fff;
-            color:#5d605c;
+            background:var(--rigma-panel);
+            color:#c4c7ca;
             font-size:17px;
             line-height:1.7;
         }
@@ -66,7 +66,7 @@
 
         .flight-case-page .case-product h2{
             max-width:570px;
-            color:#151615;
+            color:#fff;
             font-size:clamp(42px,4.6vw,68px);
             line-height:.96;
             letter-spacing:-2px;
@@ -76,7 +76,7 @@
         .flight-case-page .case-product-intro{
             max-width:570px;
             margin-top:24px;
-            color:#5d605c;
+            color:#c4c7ca;
             font-size:18px;
             line-height:1.65;
         }
@@ -95,7 +95,7 @@
         }
 
         .flight-case-page .case-meta-label{
-            color:#777b76;
+            color:var(--rigma-muted);
             font-size:11px;
             font-weight:700;
             letter-spacing:1.5px;
@@ -103,7 +103,7 @@
         }
 
         .flight-case-page .case-meta-value{
-            color:#202220;
+            color:#f0f2f4;
             font-size:14px;
             line-height:1.5;
         }
@@ -122,12 +122,13 @@
             justify-content:center;
             overflow:hidden;
             border:1px solid var(--rigma-line);
-            background:#fff;
+            background:var(--rigma-panel);
         }
 
         .flight-case-page .case-image img{
             width:94%;
-            height:390px;
+            height:360px;
+            margin-bottom:30px;
             object-fit:contain;
         }
 
@@ -135,7 +136,7 @@
             position:absolute;
             left:18px;
             bottom:16px;
-            color:#777b76;
+            color:var(--rigma-muted);
             font-size:10px;
             font-weight:700;
             letter-spacing:2px;
@@ -160,7 +161,7 @@
             padding:34px;
             border-right:1px solid var(--rigma-line);
             border-bottom:1px solid var(--rigma-line);
-            background:#fff;
+            background:var(--rigma-panel);
         }
 
         .flight-case-page .case-feature-index{
@@ -172,7 +173,7 @@
 
         .flight-case-page .case-feature h3{
             margin-top:52px;
-            color:#151615;
+            color:#fff;
             font-size:26px;
             line-height:1.12;
             text-transform:uppercase;
@@ -180,13 +181,13 @@
 
         .flight-case-page .case-feature p{
             margin-top:14px;
-            color:#646763;
+            color:var(--rigma-muted);
             font-size:15px;
             line-height:1.6;
         }
 
         .flight-case-page .contact-panel{
-            background:linear-gradient(135deg,#fff 0,#efffdc 100%);
+            background:var(--rigma-panel);
         }
 
         @media (max-width:1100px){
@@ -225,7 +226,7 @@
             }
 
             .flight-case-page .case-image img{
-                height:330px;
+                height:300px;
             }
 
             .flight-case-page .case-meta-row{
@@ -236,12 +237,10 @@
     </style>
 </head>
 <body>
-    <div id="header"></div>
+    <div id="header"><nav class="fallback"><a href="/">RIGMA</a><a href="/products/">Products</a><a href="/contact/">Contact</a></nav></div>
 
     <main class="catalog-main flight-case-page">
-        <div class="catalog-breadcrumbs">
-            <div class="catalog-container"><a href="/">Home</a><span>/</span>Flight Case</div>
-        </div>
+        <div class="catalog-breadcrumbs"><div class="catalog-container"><a href="/">Home</a><span>/</span><a href="/products/">Products</a><span>/</span>Flight cases</div></div>
 
         <section class="case-hero">
             <div class="catalog-container case-hero-grid">
@@ -249,12 +248,13 @@
                     <span class="catalog-eyebrow">Stage hoist transport</span>
                     <h1 class="catalog-title">Purpose-built <span class="accent">flight cases.</span></h1>
                     <p class="catalog-intro">Protect RIGMA stage hoists in storage, transit and daily production. Choose the case configuration that matches the hoist capacity.</p>
+                    <div class="catalog-actions"><a class="catalog-button primary" href="#configurations">View cases</a></div>
                 </div>
                 <p class="case-hero-note">Three practical formats cover RIGMA hoists from 250 kg to 2000 kg, with protected interiors and professional touring hardware.</p>
             </div>
         </section>
 
-        <section class="case-products">
+        <section class="case-products" id="configurations">
             <div class="catalog-container">
                 <div class="section-heading">
                     <div><span class="catalog-eyebrow">Available configurations</span><h2>Select by hoist capacity.</h2></div>
@@ -336,6 +336,6 @@
     </main>
 
     <div id="footer"></div>
-    <script src="/js/site-shell.js?v=2" defer></script>
+    <script type="module" src="/js/site-shell.js?v=4"></script>
 </body>
 </html>

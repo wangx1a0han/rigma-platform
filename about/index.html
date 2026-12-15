@@ -6,16 +6,16 @@
     <title>About RIGMA | Professional Stage Lifting Systems</title>
     <meta name="description" content="Learn about RIGMA, a professional stage lifting brand focused on reliable hoists, coordinated systems and long-term support for the global entertainment industry.">
     <link rel="canonical" href="https://www.rigmahoist.com/about/">
-    <link rel="stylesheet" href="/css/style.css?v=3">
-    <link rel="stylesheet" href="/css/products.css?v=3">
+    <link rel="stylesheet" href="/css/style.css?v=4">
+    <link rel="stylesheet" href="/css/products.css?v=4">
     <style>
         .about-page{
-            --about-green:#8cff00;
-            --about-ink:#151615;
-            --about-muted:#60625f;
-            --about-line:#d7d8d3;
-            --about-soft:#f4f4f1;
-            --about-white:#fff;
+            --about-green:var(--rigma-green);
+            --about-ink:#fff;
+            --about-muted:#c4c7ca;
+            --about-line:var(--rigma-line);
+            --about-soft:#000;
+            --about-white:var(--rigma-panel);
         }
 
         .about-page .about-hero{
@@ -36,7 +36,7 @@
         .about-page .about-title{
             max-width:980px;
             color:var(--about-ink);
-            font-size:clamp(66px,8vw,124px);
+            font-size:clamp(58px,7vw,108px);
             font-weight:800;
             line-height:.86;
             letter-spacing:-6px;
@@ -102,7 +102,7 @@
 
         .about-page .about-label{
             display:inline-block;
-            color:#587132;
+            color:var(--about-green);
             font-size:12px;
             font-weight:800;
             letter-spacing:3.5px;
@@ -158,12 +158,12 @@
             padding:34px;
             border-right:1px solid var(--about-line);
             border-bottom:1px solid var(--about-line);
-            background:#fff;
+            background:var(--rigma-panel);
         }
 
         .about-page .principle-number,
         .about-page .process-number{
-            color:#6f9a37;
+            color:var(--about-green);
             font-size:12px;
             font-weight:800;
             letter-spacing:2px;
@@ -172,7 +172,7 @@
         .about-page .principle-card h3{
             margin-top:76px;
             color:var(--about-ink);
-            font-size:28px;
+            font-size:clamp(21px,2vw,28px);
             line-height:1.05;
             text-transform:uppercase;
         }
@@ -303,11 +303,11 @@
             flex-direction:column;
             justify-content:flex-end;
             border:1px solid var(--about-line);
-            background:#fff;
+            background:var(--rigma-panel);
         }
 
         .about-page .application-item span{
-            color:#7b7e79;
+            color:var(--rigma-muted);
             font-size:10px;
             font-weight:700;
             letter-spacing:2px;
@@ -316,7 +316,7 @@
         .about-page .application-item h3{
             margin-top:18px;
             color:var(--about-ink);
-            font-size:24px;
+            font-size:clamp(19px,1.7vw,24px);
             text-transform:uppercase;
         }
 
@@ -327,7 +327,7 @@
             gap:70px;
             align-items:center;
             border:1px solid var(--about-line);
-            background:linear-gradient(135deg,#fff 0,#efffdc 100%);
+            background:var(--rigma-panel);
         }
 
         .about-page .future-panel h2{
@@ -386,6 +386,11 @@
             background:transparent;
         }
 
+        @media (max-width:1250px){
+            .about-page .principle-grid,
+            .about-page .application-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+        }
+
         @media (max-width:1100px){
             .about-page .about-hero-grid,
             .about-page .about-intro-grid,
@@ -394,9 +399,10 @@
                 grid-template-columns:1fr;
             }
 
-            .about-page .principle-grid,
-            .about-page .application-grid{
-                grid-template-columns:repeat(2,minmax(0,1fr));
+            .about-page .about-heading-row{
+                flex-direction:column;
+                align-items:flex-start;
+                gap:20px;
             }
 
             .about-page .system-message{
@@ -413,7 +419,7 @@
             }
 
             .about-page .about-title{
-                font-size:clamp(50px,15vw,70px);
+                font-size:clamp(37px,13.1vw,70px);
                 letter-spacing:-3px;
             }
 
@@ -433,7 +439,7 @@
             }
 
             .about-page .about-heading-row h2{
-                font-size:42px;
+                font-size:clamp(32px,10vw,42px);
                 letter-spacing:-2px;
             }
 
@@ -452,21 +458,21 @@
 
             .about-page .system-message{
                 min-height:380px;
-                padding:38px 28px;
+                padding:32px 20px;
             }
 
             .about-page .system-message h2{
-                font-size:46px;
+                font-size:clamp(30px,9vw,46px);
                 letter-spacing:-2px;
             }
 
             .about-page .system-item{
-                grid-template-columns:42px 1fr;
+                grid-template-columns:28px minmax(0,1fr);
                 padding:26px 22px;
             }
 
             .about-page .process-item{
-                grid-template-columns:52px 1fr;
+                grid-template-columns:30px minmax(0,1fr);
                 gap:20px;
                 padding:28px 0;
             }
@@ -476,7 +482,7 @@
             }
 
             .about-page .future-panel{
-                padding:38px 28px;
+                padding:32px 20px;
                 gap:34px;
             }
 
@@ -487,6 +493,14 @@
             .about-page .about-contact-grid{
                 grid-template-columns:1fr;
             }
+        }
+        .system-item strong a { color: inherit; }
+        .system-item strong a:hover { color: var(--about-green); }
+        .system-item strong a::after { content: " ↗"; color: var(--about-green); font-size: .7em; }
+        @media (max-width: 540px) {
+            .about-page .process-item h3 { font-size: 23px; }
+            .about-page .system-item strong { font-size: 17px; }
+            .about-page .future-panel h2, .about-page .about-contact h2 { font-size: 9vw; }
         }
     </style>
     <script type="application/ld+json">
@@ -502,7 +516,7 @@
     </script>
 </head>
 <body>
-    <div id="header"></div>
+    <div id="header"><nav class="fallback"><a href="/">RIGMA</a><a href="/products/">Products</a><a href="/contact/">Contact</a></nav></div>
 
     <main class="catalog-main about-page">
         <div class="catalog-breadcrumbs">
@@ -554,10 +568,10 @@
                         <div><h2>More than<br><span>a hoist.</span></h2><p>A reliable lifting solution depends on every part of the workflow. RIGMA connects lifting, control, transport and system integration so customers can select equipment around the complete application.</p></div>
                     </div>
                     <div class="system-list">
-                        <div class="system-item"><span>01</span><div><strong>Hoists</strong><p>Lifting equipment for different capacities, standards and operating requirements.</p></div></div>
-                        <div class="system-item"><span>02</span><div><strong>Control</strong><p>Control options for single-hoist and coordinated multi-hoist systems.</p></div></div>
-                        <div class="system-item"><span>03</span><div><strong>Transport</strong><p>Purpose-built flight cases for protected storage and repeated movement.</p></div></div>
-                        <div class="system-item"><span>04</span><div><strong>Accessories</strong><p>Supporting components for practical system configuration and integration.</p></div></div>
+                        <div class="system-item"><span>01</span><div><strong><a href="/products/hoist/">Hoists</a></strong><p>Lifting equipment for different capacities, standards and operating requirements.</p></div></div>
+                        <div class="system-item"><span>02</span><div><strong><a href="/products/controller/">Control</a></strong><p>Control options for single-hoist and coordinated multi-hoist systems.</p></div></div>
+                        <div class="system-item"><span>03</span><div><strong><a href="/products/flight-case/">Transport</a></strong><p>Purpose-built flight cases for protected storage and repeated movement.</p></div></div>
+                        <div class="system-item"><span>04</span><div><strong><a href="/products/accessories/">Accessories</a></strong><p>Supporting components for practical system configuration and integration.</p></div></div>
                     </div>
                 </div>
             </div>
@@ -578,7 +592,7 @@
             </div>
         </section>
 
-        <section class="about-section about-section-soft">
+        <section id="applications" class="about-section about-section-soft">
             <div class="catalog-container">
                 <div class="about-heading-row">
                     <div><span class="about-label">Professional environments</span><h2>Made for demanding productions.</h2></div>
@@ -590,6 +604,7 @@
                     <article class="application-item"><span>03 · VENUE</span><h3>Theatres</h3></article>
                     <article class="application-item"><span>04 · INSTALLATION</span><h3>Entertainment spaces</h3></article>
                 </div>
+                <div class="catalog-actions"><a class="catalog-button" href="/#video">Watch the video</a><a class="catalog-button primary" href="/contact/">Discuss a project</a></div>
             </div>
         </section>
 
@@ -611,6 +626,6 @@
     </main>
 
     <div id="footer"></div>
-    <script src="/js/site-shell.js?v=2" defer></script>
+    <script type="module" src="/js/site-shell.js?v=4"></script>
 </body>
 </html>

@@ -1,80 +1,27 @@
 <header class="header">
     <div class="header-container">
-
-        <!-- Logo -->
-        <div class="logo">
-            <a href="/index.html" aria-label="RIGMA home">
-                <img src="/assets/images/logo/logo.png" alt="RIGMA">
-            </a>
-        </div>
-
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
-            <span></span>
-            <span></span>
-            <span></span>
-            <span class="sr-only">Open menu</span>
+        <a class="logo" href="/" aria-label="RIGMA home">
+            <img src="/assets/images/logo/logo.png" alt="RIGMA">
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Main menu" aria-expanded="false" aria-controls="primary-navigation">
+            <span></span><span></span><span></span>
         </button>
-
-        <!-- Navigation -->
-        <nav class="nav" id="primary-navigation">
+        <nav class="nav" id="primary-navigation" aria-label="Main">
             <ul>
-
-                <!-- Products -->
                 <li class="dropdown">
-                    <a href="#">
-                        PRODUCTS
-                        <span class="arrow">▼</span>
-                    </a>
-
-                    <ul class="dropdown-menu">
-                        <li>
-                            <a href="/products/hoist/index.html">HOIST</a>
-                        </li>
-                        <li>
-                            <a href="/products/flight-case/index.html">FLIGHT CASE</a>
-                        </li>
-                        <li>
-                            <a href="/products/controller/index.html">CONTROLLER</a>
-                        </li>
-                        <li>
-                            <a href="/products/accessories/index.html">ACCESSORIES</a>
-                        </li>
+                    <a href="/products/">Products</a>
+                    <button class="product-toggle" type="button" aria-label="Product categories" aria-expanded="false" aria-controls="product-navigation"></button>
+                    <ul class="dropdown-menu" id="product-navigation">
+                        <li><a href="/products/hoist/">Hoists</a></li>
+                        <li><a href="/products/flight-case/">Flight cases</a></li>
+                        <li><a href="/products/controller/">Controllers</a></li>
+                        <li><a href="/products/accessories/">Accessories</a></li>
                     </ul>
                 </li>
-
-                <li>
-                    <a href="#">PROJECTS</a>
-                </li>
-
-                <li>
-                    <a href="/about/">ABOUT</a>
-                </li>
-
-                <li>
-                    <a href="#">CONTACT</a>
-                </li>
-
-                <li>
-                    <a href="#">LOGIN</a>
-                </li>
-
-                <!-- Language -->
-                <li class="dropdown language">
-                    <a href="#">
-                        EN
-                        <span class="arrow">▼</span>
-                    </a>
-
-                    <ul class="dropdown-menu language-menu">
-                        <li>
-                            <a href="#">English</a>
-                        </li>
-                        <li>
-                            <a href="#">Español</a>
-                        </li>
-                    </ul>
-                </li>
-
+                <li><a href="/about/#applications">Applications</a></li>
+                <li><a href="/about/">About</a></li>
+                <li><a href="/support/">Support</a></li>
+                <li><a href="/contact/">Contact</a></li>
             </ul>
         </nav>
     </div>
